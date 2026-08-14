@@ -1,0 +1,7 @@
+.bars {
+    border-top: 5px solid orange;
+    border-bottom: 5px solid orange;
+    width: 250px;
+    margin: 0px auto;
+    padding: 10px;
+}
