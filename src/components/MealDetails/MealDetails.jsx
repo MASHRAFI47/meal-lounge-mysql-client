@@ -42,7 +42,7 @@ const MealDetails = () => {
     //insert meals data in requested
     const { mutateAsync } = useMutation({
         mutationFn: async (mealData) => {
-            const { data } = await axiosSecure.post(`/requested`, mealData)
+            const { data } = await axiosCommon.post(`/requested`, mealData)
             return data
         },
         onSuccess: (data) => {
@@ -138,7 +138,7 @@ const MealDetails = () => {
 
 
     return (
-        <div className="relative top-40">
+        <div className="py-10">
             <div className="container mx-auto mb-10">
                 <div className="">
                     <div className="space-y-2 mb-5">

@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async"
 import useAxiosCommon from "../../hooks/useAxiosCommon"
 import MealCard from "../../components/Cards/MealCard"
 import LoadingSpinner from "../../components/LoadingSpinner/LoadingSpinner"
+import SectionTitle from "../../components/SectionTitle/SectionTitle"
 
 
 // const getArticles = async ({ pageParam = 0 }) => {
@@ -60,7 +61,10 @@ const Meals = () => {
                     <title>Meal Lounge | Meals</title>
                 </Helmet>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 relative py-10">
+                <div className="container mx-auto py-5">
+                    <SectionTitle title={'Meals'} desc={'Choose your desired meals'} />
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 relative py-5">
                     {
                         filteredMeals.map(meal => <MealCard key={meal?._id} meal={meal} />)
                     }

@@ -22,11 +22,16 @@ const UpcomingMeals = () => {
   if (isLoading) return <LoadingSpinner />
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 container mx-auto relative top-40">
-      {
-        filteredMeals.map(meal => <UpcomingMealCard key={meal?._id} meal={meal} refetch={refetch} />)
-      }
-    </div>
+    <section className="bg-[#f5eddf] py-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 container mx-auto">
+        {
+          filteredMeals.length === 0 ? <span className="pt-10 font-semibold text-xl">No upcoming meals yet</span> : ""
+        }
+        {
+          filteredMeals.map(meal => <UpcomingMealCard key={meal?._id} meal={meal} refetch={refetch} />)
+        }
+      </div>
+    </section>
   )
 }
 

@@ -18,19 +18,19 @@ const Login = () => {
         formState: { errors },
     } = useForm()
     const onSubmit = (data) => {
-        const { email, password } = data;
-        signInUser(email, password)
+    const { email, password } = data;
+
+    signInUser(email, password)
             .then(result => {
-                toast.success("Sign In Successful")
-                navigate('/')
-                const user = { email }
-                axios.post('https://meal-lounge-server.vercel.app/jwt', user, {
-                    withCredentials: true
-                })
-                    .then(res => console.log(res.data))
-                console.log(result.user)
+                toast.success("Sign In Successful");
+                console.log(result.user);
+                navigate('/');
             })
-    }
+            .catch(error => {
+                console.error(error);
+                toast.error(error.message || "Invalid email or password");
+            });
+    };
 
     const handleGoogleSignIn = () => {
         googleLogIn()

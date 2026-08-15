@@ -2,7 +2,7 @@ import logo from '../../assets/mealloungewhite.png'
 
 const Footer = () => {
   return (
-    <footer className="footer p-10 bg-[#141D33] text-base-content relative top-60">
+    <footer className="footer p-10 bg-[#141D33] text-base-content">
       <aside className="text-white">
         <img src={logo} className='w-24' alt="" />
         <p>Meal Lounge.<br />Providing fresh meals since 2022</p>

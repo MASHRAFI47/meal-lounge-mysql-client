@@ -10,6 +10,7 @@ const Header = () => {
         <li><NavLink to={'/meals'} className={'font-bold bg-[#c79b3b] ml-4 text-white'}>Meals</NavLink></li>
         <li><NavLink to={'/upcoming-meals'} className={'font-bold bg-[#c79b3b] ml-4 text-white'}>Upcoming</NavLink></li>
         <li><NavLink to={'/checkout'} className={'font-bold bg-[#c79b3b] ml-4 text-white'}>Checkout</NavLink></li>
+        <li><NavLink to={'/contact'} className={'font-bold bg-[#c79b3b] ml-4 text-white'}>Contact</NavLink></li>
     </>
     return (
         

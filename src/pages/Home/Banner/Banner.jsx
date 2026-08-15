@@ -78,7 +78,7 @@ const Banner = () => {
                                 </h1>
                             </div>
 
-                            <p className='pt-6 px-8 md:px-10 lg:px-0' data-aos="fade-up" data-aos-duration="1200">MCPIC is dedicated to fostering a community of innovative thinkers, tech enthusiasts, and future leaders in information technology and computer science.</p>
+                            <p className='pt-6 px-8 md:px-10 lg:px-0' data-aos="fade-up" data-aos-duration="1200">Order by the plate or subscribe to a membership. Every dish is prepared to order and tracked from kitchen to table.</p>
 
 
                             <div className='pt-6 pl-8 md:pl-10 lg:pl-0'>

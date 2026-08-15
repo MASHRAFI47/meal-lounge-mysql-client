@@ -26,6 +26,8 @@ import UpcomingMealsAdmin from "../pages/Dashboard/Admin/UpcomingMealsAdmin";
 import ErrorPage from "../pages/ErrorPage/ErrorPage";
 import AdminRoute from "./AdminRoute";
 import BasicInfo from "../pages/Dashboard/Admin/BasicInfo/BasicInfo";
+import AllServedMeals from "../pages/Dashboard/Admin/AllServedMeals";
+import Contact from "../pages/Contact/Contact";
 
 
 
@@ -42,6 +44,10 @@ export const router = createBrowserRouter([
             {
                 path: "/meals",
                 element: <Meals />,
+            },
+            {
+                path: "/contact",
+                element: <Contact />,
             },
             {
                 path: "/meal-details/:id",
@@ -84,6 +90,10 @@ export const router = createBrowserRouter([
             {
                 path: "add-meal",
                 element: <AdminRoute><AddMeal /></AdminRoute>
+            },
+            {
+                path: "all-served-meals",
+                element: <AdminRoute><AllServedMeals /></AdminRoute>
             },
             {
                 path: "all-meals",

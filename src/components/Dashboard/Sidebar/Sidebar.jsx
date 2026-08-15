@@ -7,6 +7,7 @@ import AdminMenu from "../Menu/AdminMenu";
 
 import { GiHamburgerMenu } from "react-icons/gi";
 
+import mealLogo from "../../../assets/food-logo.png"
 
 
 //
@@ -32,7 +33,7 @@ const Sidebar = () => {
     return (
         <div>
             <div className="hidden md:block">
-                <Link to={'/'}><img src={logo} className="w-24 mx-auto mt-2" alt="" /></Link>
+                <Link to={'/'}><img src={mealLogo} className="w-24 mx-auto mt-2" alt="" /></Link>
                 <div className="mt-5">
                     {role === 'admin' && <AdminMenu />}
                     {role === 'guest' && <GuestMenu />}
@@ -40,7 +41,7 @@ const Sidebar = () => {
 
                 <div className="absolute bottom-10 left-5">
                     <ul>
-                        <li className="btn" onClick={logOut}>Logout</li>
+                        <li className="btn bg-[#c79a3b] text-[#080f0e] text-[0.75rem] hover:bg-yellow-400 hover: transition-all ease-in-out duration-500 btn-sm" onClick={logOut}>Logout</li>
                     </ul>
                 </div>
             </div>

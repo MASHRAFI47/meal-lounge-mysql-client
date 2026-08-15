@@ -4,9 +4,13 @@ import Footer from "../components/Footer/Footer"
 
 const Root = () => {
     return (
-        <div>
+        <div className="flex min-h-screen flex-col">
             <Header />
-            <Outlet />
+
+            <main className="flex-1 bg-[#f5eedf]">
+                <Outlet />
+            </main>
+
             <Footer />
         </div>
     )
